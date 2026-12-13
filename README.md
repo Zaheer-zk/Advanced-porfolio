@@ -1,14 +1,13 @@
-# Zaheer Khan Portfolio 👨‍💻
+# Zaheer Khan — Portfolio
 
-Welcome to my portfolio! I am Zaheer Khan, a Senior Full Stack Developer with 5+ years of experience building scalable web applications, REST APIs, and high-performance user interfaces. I am currently a Senior Software Development Engineer at TAMM (EDGE Corporation) in Abu Dhabi, with strong expertise in JavaScript, TypeScript, React, Next.js, Node.js, NestJS, SQL, MongoDB, AWS, and Docker.
-## 🛠️ Tech Stack
+Personal portfolio for **Zaheer Khan**, Senior Full Stack Software Development Engineer at TAMM (EDGE Corporation) in Abu Dhabi, UAE.
 
-The website is built using the following technologies:
+Built with zero frameworks or build tools — pure semantic HTML, responsive CSS with warm paper light & obsidian dark themes, and modular Vanilla JavaScript:
 
-    HTML 🌐
-    CSS 🎨
-    JavaScript 🚀
+- **Sticky Editorial Identity Rail** with live Abu Dhabi (`Asia/Dubai`) telemetry and scroll-spy navigation
+- **Selected Work & Architecture Case Drawers** covering enterprise TAMM platforms alongside open-source builds (`Jaanch`, `Clipboard`, `Quick Easy Mart`, `Route to Janna`)
+- **Searchable GitHub Archive** combining curated metadata with live GitHub API enrichment
+- **Interactive Craft Lab** featuring interactive specimens inspired by `JAANCH-WE_MOVE_INDIA`, `ios_clipboard`, and `console-beauty`
+- **Global Command Palette (`⌘K` / `Ctrl+K`)** for keyboard-first navigation
 
-## 🚀 Demo
-
-You can check out the live demo of my portfolio [here](http://zaheer-zk.github.io/Advanced-porfolio/). Feel free to explore and get in touch with me for any queries or collaborations! 😃
+Live URL: [https://zaheer-zk.github.io/Advanced-porfolio/](https://zaheer-zk.github.io/Advanced-porfolio/)

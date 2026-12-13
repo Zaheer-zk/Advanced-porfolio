@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zaheer-zk.github.io/Advanced-porfolio/sitemap.xml
